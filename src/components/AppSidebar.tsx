@@ -1,5 +1,6 @@
-import { LayoutDashboard, CheckSquare, TrendingUp, Settings, Trophy } from "lucide-react";
+import { LayoutDashboard, CheckSquare, TrendingUp, Settings, Trophy, Shield, Users, User } from "lucide-react";
 import { NavLink } from "react-router-dom";
+import { useRole } from "@/contexts/RoleContext";
 import {
   Sidebar,
   SidebarContent,
@@ -13,7 +14,7 @@ import {
   useSidebar,
 } from "@/components/ui/sidebar";
 
-const menuItems = [
+const commonItems = [
   { title: "Dashboard", url: "/", icon: LayoutDashboard },
   { title: "Tasks & Goals", url: "/tasks", icon: CheckSquare },
   { title: "Analytics", url: "/analytics", icon: TrendingUp },
@@ -21,9 +22,24 @@ const menuItems = [
   { title: "Settings", url: "/settings", icon: Settings },
 ];
 
+const roleSpecificItems = {
+  admin: [
+    { title: "Admin Panel", url: "/admin", icon: Shield },
+  ],
+  manager: [
+    { title: "Team Management", url: "/manager", icon: Users },
+  ],
+  employee: [
+    { title: "My Performance", url: "/employee", icon: User },
+  ],
+};
+
 export function AppSidebar() {
   const { state } = useSidebar();
+  const { user } = useRole();
   const isCollapsed = state === "collapsed";
+  
+  const menuItems = [...commonItems, ...roleSpecificItems[user.role]];
 
   return (
     <Sidebar collapsible="icon">
