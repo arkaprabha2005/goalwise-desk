@@ -1,73 +1,28 @@
-# Welcome to your Lovable project
+# Goalwise Desk
 
-## Project info
+**A productivity and goal-accountability platform built to help teams stay focused, track objectives, and measure progress.**
 
-**URL**: https://lovable.dev/projects/34d0bc09-d82d-480e-a8a8-a7cce6e3804e
+🔗 **Live Demo:** https://goalwise-desk.vercel.app/
 
-## How can I edit this code?
+## Overview
 
-There are several ways of editing your application.
+Goalwise Desk is a web-based productivity platform designed to make goal management and team accountability more structured. It provides a shared space to keep track of objectives, monitor progress, and encourage consistency through a leaderboard-driven experience.
 
-**Use Lovable**
+## Key Features
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/34d0bc09-d82d-480e-a8a8-a7cce6e3804e) and start prompting.
+- **Goal Tracking:** Organise and monitor goals in one place.
+- **Progress Monitoring:** Keep track of progress towards defined objectives.
+- **Leaderboard:** Encourage accountability and healthy competition through performance visibility.
+- **Centralised Dashboard:** Bring productivity and goal-related information together in one interface.
 
-Changes made via Lovable will be committed automatically to this repo.
+## Live Demo
 
-**Use your preferred IDE**
+Explore the project: https://goalwise-desk.vercel.app/
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## Purpose
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+The project explores how structured goal management and transparent progress tracking can improve productivity, consistency, and accountability within teams.
 
-Follow these steps:
+---
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/34d0bc09-d82d-480e-a8a8-a7cce6e3804e) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+*Built as a productivity-focused web application.*
